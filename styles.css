@@ -1,6 +1,6 @@
 * {
     box-sizing: border-box;
-    margin: 12px;
+    margin-left: 20px;
     padding: 0;
 }
 
@@ -222,4 +222,364 @@ table {
 
 .site-header nav a:hover {
   color: #2b6cb0;
+}
+/* ===== SAPPHIRE CODING CLUB - ADVANCED CSS ===== */
+
+/* 1. VARIABLES - easy to change colours in one place */
+:root{
+  --sapphire: #0f2a6b;
+  --blue: #2563eb;
+  --light-blue: #dbeafe;
+  --light-grey: #f1f5f9;
+  --white: #ffffff;
+  --dark: #1e293b;
+  --text-grey: #475569;
+  --radius: 14px;
+  --shadow: 0 8px 20px rgba(15, 42, 107, 0.12);
+}
+
+/* 2. RESET + BASE */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 3. HEADER - LOGO LEFT, LINKS RIGHT CORNER */
+.site-header{
+  background: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-area{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 19px;
+  color: var(--sapphire);
+}
+
+.logo-area img{
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 50%;
+  /* NO FILTER - teacher said remove filter */
+  filter: none;
+}
+
+.main-nav{
+  display: flex;
+  gap: 28px;
+  padding-right: 10px; /* not too close to corner */
+}
+
+.main-nav a{
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--dark);
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.main-nav a:hover{
+  background: var(--sapphire);
+  color: var(--white);
+}
+
+/* 4. HERO / WELCOME SECTION */
+.hero{
+  background: linear-gradient(135deg, #0f2a6b, #2563eb);
+  color: white;
+  padding: 60px 40px;
+  border-radius: 0 0 24px 24px;
+  margin-bottom: 30px;
+}
+
+.hero h1{
+  font-size: 42px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.hero p{
+  font-size: 17px;
+  opacity: 0.9;
+  max-width: 600px;
+}
+
+/* 5. MAIN CONTENT LAYOUT */
+main, .page{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+section{
+  background: var(--white);
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 28px;
+}
+
+h2{
+  color: var(--sapphire);
+  font-size: 26px;
+  margin-bottom: 14px;
+  border-left: 6px solid var(--blue);
+  padding-left: 12px;
+}
+
+h3{
+  color: var(--sapphire);
+  margin-bottom: 8px;
+}
+
+/* 6. IMAGES - NO FILTER, NICE BORDER */
+img{
+  max-width: 100%;
+  border-radius: var(--radius);
+  filter: none;
+}
+
+.class-photo{
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* 7. WEEKLY SCHEDULE TABLE - DESIGNED */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: var(--radius);
+  margin-top: 12px;
+}
+
+caption{
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--sapphire);
+  padding: 10px;
+  text-align: left;
+}
+
+th{
+  background: var(--sapphire);
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+td{
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 15px;
+}
+
+tr:nth-child(even){
+  background: var(--light-blue);
+}
+
+tr:hover{
+  background: #bfdbfe;
+}
+
+/* 8. FUN FACT - TWO COLUMNS */
+.fun-fact-layout{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.quick-facts{
+  background: var(--light-grey);
+  border: 2px solid var(--light-blue);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.quick-facts li{
+  margin-bottom: 10px;
+  margin-left: 18px;
+}
+
+/* 9. ABOUT PAGE - WHAT WE DO + MISSION */
+.two-columns{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card{
+  background: var(--light-grey);
+  padding: 22px;
+  border-radius: var(--radius);
+  border-top: 5px solid var(--blue);
+}
+
+.card ul{
+  margin-left: 18px;
+}
+
+.values-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.value-box{
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+/* 10. CONTACT FORM - DESIGNED */
+form{
+  background: var(--light-blue);
+  padding: 24px;
+  border-radius: var(--radius);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+form label{
+  font-weight: 700;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input, select, textarea{
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  background: white;
+}
+
+input:focus, select:focus, textarea:focus{
+  border-color: var(--blue);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+button{
+  background: var(--sapphire);
+  color: white;
+  border: none;
+  padding: 13px 24px;
+  border-radius: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover{
+  background: var(--light-blue);
+  transform: translateY(-2px);
+}
+
+/* 11. FOOTER - DESIGNED LIKE A TABLE / GRID */
+.site-footer{
+  background: var(--sapphire);
+  color: white;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 30px;
+  padding: 40px;
+  margin-top: 20px;
+}
+
+.site-footer h3{
+  color: white;
+  margin-bottom: 12px;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 8px;
+}
+
+.site-footer a{
+  display: block;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.site-footer a:hover{
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.site-footer p{
+  opacity: 0.9;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* 12. PROJECT CARDS */
+.project-card{
+  border: 1px solid #e2e8f0;
+  border-left: 6px solid var(--blue);
+  padding: 20px;
+  border-radius: var(--radius);
+  margin-bottom: 18px;
+  background: white;
+  transition: 0.3s;
+}
+
+.project-card:hover{
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+
+/* 13. RESPONSIVE - FOR PHONE */
+@media (max-width: 700px){
+  .site-header{
+    padding: 12px 18px;
+  }
+  .logo-area span{
+    font-size: 15px;
+  }
+  .main-nav{
+    gap: 8px;
+    padding-right: 0;
+  }
+  .hero h1{
+    font-size: 30px;
+  }
+  .fun-fact-layout, .two-columns, .site-footer, form{
+    grid-template-columns: 1fr;
+  }
+  .site-footer{
+    padding: 28px 20px;
+  }
 }
